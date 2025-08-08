@@ -1,0 +1,4 @@
+/* Academic Record Page Styles */
+.progressBar {
+    width: var(--progress-width);
+}
